@@ -186,11 +186,12 @@ Qingcheng Zhu, Yangyang Ren, **Linlin Yang**, Mingbao Lin, Yanjing Li, Sheng Xu,
 - AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA<br>
 Yuguang Yang, Zhewen Tan, Canyu Chen, Linlin Yang, Cheng Chi, Chunyang Liu, Kehua Sheng, Jinyu Yang, Baochang Zhan, Bo Zhang, Yan Wang, Xianbin Cao<br>
 *NeurIPS*, 2026.<br>
+[[arXiv]](https://arxiv.org/abs/2611.12382v1)
 
 - Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA<br>
 Canyu Chen, Yuguang Yang, Jianing Pang, Zhewen Tan, Cheng Chi, Chunyang Liu, Kehua Sheng, Bo Zhang, Linlin Yang, Xiaoyan Luo, Yan Wang, Baochang Zhang<br>
 *NeurIPS*, 2026.<br>
-
+[[OpenReview]](https://openreview.net/forum?id=ChIexaZeP5)
 
 - UniFaceTalk: Universal One-Shot 3D Talking-Head Synthesis via Motion-Disentangled Gaussian Splatting<br>
 Fang Liu, Zhaoxu Sun, Hanlin Yan, Ran Zuo\*, **Linlin Yang**\*<br>
@@ -199,10 +200,12 @@ Fang Liu, Zhaoxu Sun, Hanlin Yan, Ran Zuo\*, **Linlin Yang**\*<br>
 - Token-to-Pixel Semantic Guidance for Document Image Tampering Localization<br>
 Tiancheng Wang, Haoyu Huang, Zichao Feng, **Linlin Yang**\*, Sheng Xu, Baochang Zhang<br>
 *EMNLP Findings*, 2026.<br>
+[[ACL]](https://aclanthology.org/2026.findings-emnlp.1859/)
 
 - S<sup>3</sup>-LoRA: Sharpness-Score Sampling for Efficient and Generalizable Low-Rank Adaptation<br>
 Zhangyi Wang, Qixuan Wu, **Linlin Yang**\*, Yangyang Ren, Haoyu Huang, Sheng Xu, Zhongqian Fu, Haixia Pan, Baochang Zhang<br>
 *ACMMM*, 2026.<br>
+[[ACM]](https://dl.acm.org/doi/10.1145/3767308.3836326)
 
 - Security-Aware Post-Training Quantization for Mixture-of-Experts Large Language Models<br>
 Boyu Liu, Shiran Ge, Zhiyi Zhu, Canjia Li, **Linlin Yang**\*, Baochang Zhang<br>
