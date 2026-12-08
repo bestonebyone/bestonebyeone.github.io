@@ -48,6 +48,7 @@ Reviewer: Top/Outstanding Reviewers (<a href="https://neurips.cc/Conferences/202
 
 <div style="height: 200px; overflow: auto;">
 <ul>
+<li> Nov 2026: Two papers are accepted to AAAI2027.</li>
 <li> Oct 2026: I will serve as an area chair of ICML2027.</li>
 <li> Sep 2026: Two papers are accepted to NeurIPS2026.</li>
 <li> Sep 2026: I will serve as an area chair of CVPR2027.</li>
@@ -125,11 +126,6 @@ Shuo Yang, Changbai Li, Linlin Yang, Huobin Tan, Rongyu Chen, Tongfei Chen, Tian
 *arXiv*, 2026.<br>
 [[arXiv]](https://arxiv.org/pdf/2610.08341)
 
-- GeoNest: Learning to Select Failure-Aware Neighborhoods for the Irregular Knapsack Problem in a Circular Container<br>
-Zhongman Du, Huiming Zhang, Linlin Yang, Sheng Xu, Baochang Zhang<br>
-*arXiv*, 2026.<br>
-[[arXiv]](https://arxiv.org/pdf/2609.38863)
-
 - GraphHCA: Closed-Form Hindsight Credit Assignment for Long-Horizon LLM Agents<br>
 Haodong Zhu, Yangyang Ren, Changbai Li, Sheng Xu, Linlin Yang, haiguang liu, Baochang Zhang<br>
 *arXiv*, 2026.<br>
@@ -183,6 +179,16 @@ Qingcheng Zhu, Yangyang Ren, **Linlin Yang**, Mingbao Lin, Yanjing Li, Sheng Xu,
 
 
 <h3 id="pub2026">2026</h3>
+
+- SketchForcing: Causal Streaming Sketch-to-Video Generation<br>
+Fang Liu, Hanlin Yan, Zhaoxu Sun, Wenbo Xie, Linlin Yang<br>
+*AAAI*, 2027.<br>
+
+- GeoNest: Learning to Select Failure-Aware Neighborhoods for the Irregular Knapsack Problem in a Circular Container<br>
+Zhongman Du, Huiming Zhang, Linlin Yang, Sheng Xu, Baochang Zhang<br>
+*AAAI*, 2027.<br>
+[[arXiv]](https://arxiv.org/pdf/2609.38863)
+
 - AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA<br>
 Yuguang Yang, Zhewen Tan, Canyu Chen, Linlin Yang, Cheng Chi, Chunyang Liu, Kehua Sheng, Jinyu Yang, Baochang Zhan, Bo Zhang, Yan Wang, Xianbin Cao<br>
 *NeurIPS*, 2026.<br>
