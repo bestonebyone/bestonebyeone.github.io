@@ -39,7 +39,7 @@ Hand/Human Pose Estimation, Semi-/Self-Supervised Learning and Network Quantizat
 
 <div style="line-height: 1.8;">
 Workshop Organizer: DexHAND(<a href="http://hands-workshop.org">@ECCV26</a>), the HANDS workshop series (<a href="http://hands-workshop.org">@ICCV25</a>, <a href="http://hands-workshop.org">@ECCV24</a>, <a href="https://sites.google.com/view/hands2023/">@ICCV23</a>, <a href="https://sites.google.com/view/hands2022/home">@ECCV22</a>) <br>
-Area Chair: Top AC (<a href="#">NeurIPS</a>); Top-tier conferences like NeurIPS, ICML, ICLR, CVPR <br>
+Area Chair: Top AC (<a href="#">NeurIPS</a>); Top-tier conferences like NeurIPS, ICML, ICLR, CVPR, ICCV, ACMMM <br>
 Reviewer: Top/Outstanding Reviewers (<a href="https://neurips.cc/Conferences/2023/ProgramCommittee">NeurIPS</a>, <a href="https://eccv.ecva.net/Conferences/2026/ProgramCommittee">ECCV</a>); Top-tier conferences and journals like CVPR, ICCV, ECCV, ICLR, TPAMI, IJCV, PR<br>
 </div>
 
@@ -48,6 +48,7 @@ Reviewer: Top/Outstanding Reviewers (<a href="https://neurips.cc/Conferences/202
 
 <div style="height: 200px; overflow: auto;">
 <ul>
+<li> Dec 2026: I will serve as an area chair of ACMMM2027 and ICCV2027.</li>
 <li> Nov 2026: Two papers are accepted to AAAI2027.</li>
 <li> Oct 2026: I will serve as an area chair of ICML2027.</li>
 <li> Sep 2026: Two papers are accepted to NeurIPS2026.</li>
