@@ -245,7 +245,7 @@ Haodong Zhu\#, Yangyang Ren\#, Yanjing Li\*, Mingbao Lin, **Linlin Yang**\*, Xuh
 [[arXiv]](https://arxiv.org/pdf/2603.04135)
 
 - LDFE: Laplacian Decoupled Feature Enhancement Block for Dual-Stream CNN-based RGB-IR Object Detection<br>
-Wenhao Donga, Xiaoyan Luo, **Linlin Yang**\*, Haodong Zhu, Xiaorong Shi, Guodong Guo, Baochang Zhang<br>
+Wenhao Dong, Xiaoyan Luo, **Linlin Yang**\*, Haodong Zhu, Xiaorong Shi, Guodong Guo, Baochang Zhang<br>
 *PR*, 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2607.08076)
 
