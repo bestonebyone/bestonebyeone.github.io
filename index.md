@@ -181,22 +181,32 @@ Qingcheng Zhu, Yangyang Ren, **Linlin Yang**, Mingbao Lin, Yanjing Li, Sheng Xu,
 
 <h3 id="pub2026">2026</h3>
 
+- Beyond Frame Selection: Decoupled Adaptive Evidence Selection for Video Understanding with MLLMs<br>
+Tiancheng Wang, Haoyu Huang, Zhangyi Wang, **Linlin Yang**, Sheng Xu, Baochang Zhang<br>
+*ICLR*, 2027.<br>
+[[OpenReview]](https://openreview.net/forum?id=Zui9q8VUfL)
+
+- SpecGS: Frequency–Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction<br>
+Changbai Li, Shuo Yang, Huobin Tan, **Linlin Yang**, Kaiyao Zhu, Tongfei Chen, Shuwei Shao, Sheng Xu, Baochang Zhang<br>
+*ICLR*, 2027.<br>
+[[OpenReview]](https://openreview.net/forum?id=BLb2twfgDG)
+
 - SketchForcing: Causal Streaming Sketch-to-Video Generation<br>
-Fang Liu, Hanlin Yan, Zhaoxu Sun, Wenbo Xie, Linlin Yang<br>
+Fang Liu, Hanlin Yan, Zhaoxu Sun, Wenbo Xie, **Linlin Yang**<br>
 *AAAI*, 2027.<br>
 
 - GeoNest: Learning to Select Failure-Aware Neighborhoods for the Irregular Knapsack Problem in a Circular Container<br>
-Zhongman Du, Huiming Zhang, Linlin Yang, Sheng Xu, Baochang Zhang<br>
+Zhongman Du, Huiming Zhang, **Linlin Yang**, Sheng Xu, Baochang Zhang<br>
 *AAAI*, 2027.<br>
 [[arXiv]](https://arxiv.org/pdf/2609.38863)
 
 - AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA<br>
-Yuguang Yang, Zhewen Tan, Canyu Chen, Linlin Yang, Cheng Chi, Chunyang Liu, Kehua Sheng, Jinyu Yang, Baochang Zhan, Bo Zhang, Yan Wang, Xianbin Cao<br>
+Yuguang Yang, Zhewen Tan, Canyu Chen, **Linlin Yang**, Cheng Chi, Chunyang Liu, Kehua Sheng, Jinyu Yang, Baochang Zhan, Bo Zhang, Yan Wang, Xianbin Cao<br>
 *NeurIPS*, 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2611.12382v1)
 
 - Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA<br>
-Canyu Chen, Yuguang Yang, Jianing Pang, Zhewen Tan, Cheng Chi, Chunyang Liu, Kehua Sheng, Bo Zhang, Linlin Yang, Xiaoyan Luo, Yan Wang, Baochang Zhang<br>
+Canyu Chen, Yuguang Yang, Jianing Pang, Zhewen Tan, Cheng Chi, Chunyang Liu, Kehua Sheng, Bo Zhang, **Linlin Yang**, Xiaoyan Luo, Yan Wang, Baochang Zhang<br>
 *NeurIPS*, 2026.<br>
 [[OpenReview]](https://openreview.net/forum?id=ChIexaZeP5)
 
