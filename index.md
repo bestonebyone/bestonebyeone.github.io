@@ -105,7 +105,7 @@ Reviewer: Top/Outstanding Reviewers (<a href="https://neurips.cc/Conferences/202
 </div>
 
 <span id="pub"></span>
-## Publications [[Preprint](#Preprint) - [2026](#pub2026) - [2025](#pub2025) - [2024](#pub2024) - [2023](#pub2023) - [2022 and before](#pub2022)]
+## Publications [[Preprint](#Preprint) - [2027](#pub2027) - [2026](#pub2026) - [2025](#pub2025) - [2024](#pub2024) - [2023](#pub2023) - [2022 and before](#pub2022)]
 
 
 
@@ -179,7 +179,7 @@ Qingcheng Zhu, Yangyang Ren, **Linlin Yang**, Mingbao Lin, Yanjing Li, Sheng Xu,
 [[arXiv]](https://www.arxiv.org/pdf/2507.18073)
 
 
-<h3 id="pub2026">2026</h3>
+<h3 id="pub2027">2027</h3>
 
 - Beyond Frame Selection: Decoupled Adaptive Evidence Selection for Video Understanding with MLLMs<br>
 Tiancheng Wang, Haoyu Huang, Zhangyi Wang, **Linlin Yang**, Sheng Xu, Baochang Zhang<br>
@@ -199,6 +199,9 @@ Fang Liu, Hanlin Yan, Zhaoxu Sun, Wenbo Xie, **Linlin Yang**<br>
 Zhongman Du, Huiming Zhang, **Linlin Yang**, Sheng Xu, Baochang Zhang<br>
 *AAAI*, 2027.<br>
 [[arXiv]](https://arxiv.org/pdf/2609.38863)
+
+
+<h3 id="pub2026">2026</h3>
 
 - AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA<br>
 Yuguang Yang, Zhewen Tan, Canyu Chen, **Linlin Yang**, Cheng Chi, Chunyang Liu, Kehua Sheng, Jinyu Yang, Baochang Zhan, Bo Zhang, Yan Wang, Xianbin Cao<br>
